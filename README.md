@@ -1,1 +1,1 @@
-https://romawol.github.io/rsschool-cv/cv
+https://romawol.github.io/rsschool-cv/
