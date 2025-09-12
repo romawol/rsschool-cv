@@ -1,4 +1,4 @@
-## Cherepnin Gleb
+## Roma Falko
 
 Frontend developer
 
@@ -8,4 +8,4 @@ Hello! I'm a frontend developer, and I love it!
 
 I'm studying at The Rolling Scopes School.  Learning javaScript
 
-## My Skills
+
